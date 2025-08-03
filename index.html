@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="left-side">
+      <div class="profile">
+        <img src="./images/image-jeremy.png" alt="Jeremy Robson">
+        <div class="profile-info">
+          <p>Report for</p>
+          <h1>Jeremy Robson</h1>
+        </div>
+      </div>
+      <div class="timeframe">
+        <button class="active" data-timeframe="daily">Daily</button>
+        <button data-timeframe="weekly">Weekly</button>
+        <button data-timeframe="monthly">Monthly</button>
+      </div>
+    </div>
+
+    <!-- right-side -->
+    <div class="right-side">
+      <div class="card" data-category="work">
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Work</h3>
+            <img src="./images/icon-ellipsis.svg" alt="More options">
+          </div>
+          <div class="card-stats">
+            <h2 class="current-hours">5hrs</h2>
+            <p class="previous-hours">Yesterday - 7hrs</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card" data-category="play">
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Play</h3>
+            <img src="./images/icon-ellipsis.svg" alt="More options">
+          </div>
+          <div class="card-stats">
+            <h2 class="current-hours">1hr</h2>
+            <p class="previous-hours">Yesterday - 2hrs</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card" data-category="study">
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Study</h3>
+            <img src="./images/icon-ellipsis.svg" alt="More options">
+          </div>
+          <div class="card-stats">
+            <h2 class="current-hours">0hrs</h2>
+            <p class="previous-hours">Yesterday - 1hr</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card" data-category="exercise">
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Exercise</h3>
+            <img src="./images/icon-ellipsis.svg" alt="More options">
+          </div>
+          <div class="card-stats">
+            <h2 class="current-hours">1hr</h2>
+            <p class="previous-hours">Yesterday - 1hr</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card" data-category="social">
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Social</h3>
+            <img src="./images/icon-ellipsis.svg" alt="More options">
+          </div>
+          <div class="card-stats">
+            <h2 class="current-hours">1hr</h2>
+            <p class="previous-hours">Yesterday - 3hrs</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card" data-category="self-care">
+        <div class="card-content">
+          <div class="card-header">
+            <h3>Self Care</h3>
+            <img src="./images/icon-ellipsis.svg" alt="More options">
+          </div>
+          <div class="card-stats">
+            <h2 class="current-hours">0hrs</h2>
+            <p class="previous-hours">Yesterday - 1hr</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/Dev-Amna">Dev-Amna</a>.
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
